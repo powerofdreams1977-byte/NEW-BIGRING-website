@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Power BIによる不具合早期発見（5軸ダッシュボード）実績詳細 | BIGRING株式会社</title>
+  <meta name="description" content="部品別ランキング・製造LOT変化点・客先地域別・使用時間別・季節別の5軸で不具合を可視化したPower BIダッシュボードの構築実績。" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <header class="header is-scrolled" id="header">
+    <div class="header__inner">
+      <a href="index.html" class="header__logo">BIGRING</a>
+      <button class="header__hamburger" id="hamburger" aria-label="メニューを開く" aria-expanded="false">
+        <span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span>
+      </button>
+      <nav class="header__nav" id="nav">
+        <ul class="header__nav-list">
+          <li><a href="index.html#fv"             class="header__nav-link">HOME</a></li>
+          <li><a href="index.html#service-lines"  class="header__nav-link">SERVICES</a></li>
+          <li><a href="index.html#kpi"            class="header__nav-link">RESULTS</a></li>
+          <li><a href="index.html#cases"          class="header__nav-link">CASES</a></li>
+          <li><a href="index.html#faq"            class="header__nav-link">FAQ</a></li>
+          <li><a href="index.html#final-cta"      class="header__nav-link">CONTACT</a></li>
+        </ul>
+        <div class="header__actions">
+          <a href="mailto:power.of.dreams@bigring.jp?subject=%E3%80%90BIGRING%E3%81%B8%E3%81%AE%E7%84%A1%E6%96%99%E7%9B%B8%E8%AB%87%E3%80%91&body=%E4%BC%9A%E7%A4%BE%E5%90%8D%EF%BC%9A%0A%E3%81%8A%E5%90%8D%E5%89%8D%EF%BC%9A%0A%E9%83%A8%E7%BD%B2%E5%90%8D%EF%BC%9A%0A%E3%81%94%E7%9B%B8%E8%AB%87%E5%86%85%E5%AE%B9%EF%BC%9A%0A" class="header__btn header__btn--primary" id="btn-free-consult">無料相談</a>
+          <a href="#" class="header__btn header__btn--outline" id="btn-doc-request" data-doc-request>資料請求</a>
+        </div>
+      </nav>
+    </div>
+    <div class="header__notice" id="doc-request-notice" role="status" aria-live="polite" hidden>
+      <div class="header__notice-inner">資料請求フォームは現在準備中です。</div>
+    </div>
+  </header>
+
+  <main>
+    <section class="works-detail section">
+      <div class="container">
+
+        <a href="index.html" class="works-detail__back">← トップページへ戻る</a>
+
+        <div class="works-detail__header">
+          <span class="works-detail__label">WORKS DETAIL — CASE 04</span>
+          <h1 class="works-detail__title">Power BIによる不具合早期発見<br />（5軸ダッシュボード）</h1>
+          <div class="works-detail__divider"></div>
+          <p class="works-detail__caption">
+            5つの切り口で不具合を可視化し、クレーム費用低減と重点調査の優先順位付けに貢献
+          </p>
+        </div>
+
+        <div class="works-detail__body">
+
+          <article class="works-detail__block">
+            <div class="works-detail__block-num">01</div>
+            <h2 class="works-detail__block-title">課題</h2>
+            <p class="works-detail__block-text">
+              不具合情報は蓄積されているものの、定型のレポートだけでは「どこに問題が集中しているか」「変化点はどこか」が見えにくく、クレーム発生から対策着手までのリードタイムが長かった。月次／四半期単位の集計では兆候を逃しやすい状態。
+            </p>
+          </article>
+
+          <article class="works-detail__block">
+            <div class="works-detail__block-num">02</div>
+            <h2 class="works-detail__block-title">構築した5つのダッシュボード</h2>
+            <div class="works-detail__axis5">
+
+              <div class="works-detail__axis5-item">
+                <span class="works-detail__axis5-num">01</span>
+                <h3 class="works-detail__axis5-title">部品別・故障率・件数の傾向性分析</h3>
+                <p class="works-detail__axis5-text">
+                  各部品を金額・件数別にランキング。グラフの<strong>近似曲線の傾き</strong>から部品異常をアラート通知。<strong>上位10部品</strong>を対象に不具合部品の回収・調査・対策を集中実施。
+                </p>
+              </div>
+
+              <div class="works-detail__axis5-item">
+                <span class="works-detail__axis5-num">02</span>
+                <h3 class="works-detail__axis5-title">部品の製造LOT変化点確認</h3>
+                <p class="works-detail__axis5-text">
+                  製造LOTから部品不良の変化を可視化。例として <strong>「2021年9月LOTから不具合件数が急増」</strong> といった変化点を即時検出し、何らかの変化点起因の可能性を早期に把握。
+                </p>
+              </div>
+
+              <div class="works-detail__axis5-item">
+                <span class="works-detail__axis5-num">03</span>
+                <h3 class="works-detail__axis5-title">客先別・地域別の製品不良確認</h3>
+                <p class="works-detail__axis5-text">
+                  客先・地域単位で傾向性を確認。地域性や仕向け先で傾向に違いがあれば、製造不良や設計不良ではなく <strong>「客先での使われ方／市場環境の影響」</strong> の可能性が高いと早期に切り分け。
+                </p>
+              </div>
+
+              <div class="works-detail__axis5-item">
+                <span class="works-detail__axis5-num">04</span>
+                <h3 class="works-detail__axis5-title">使用時間ごとの製品不良確認</h3>
+                <p class="works-detail__axis5-text">
+                  故障時間が短い場合は<strong>製造不良の可能性大</strong>と判断。故障時間の壊れ方で「製造起因か／使用起因か」の判断材料を提供。
+                </p>
+              </div>
+
+              <div class="works-detail__axis5-item">
+                <span class="works-detail__axis5-num">05</span>
+                <h3 class="works-detail__axis5-title">季節ごとの製品不良確認</h3>
+                <p class="works-detail__axis5-text">
+                  季節に影響された部品故障の傾向性を確認。温度・湿度などの<strong>環境要因起因の不具合</strong>を早期発見し、季節前の予防的対策に活用。
+                </p>
+              </div>
+
+            </div>
+          </article>
+
+          <article class="works-detail__block">
+            <div class="works-detail__block-num">03</div>
+            <h2 class="works-detail__block-title">クレームデータの情報収集（運用設計）</h2>
+            <p class="works-detail__block-text">
+              ダッシュボードの効果を最大化するため、収集すべきクレーム情報を9項目に体系化しました。
+            </p>
+            <ul class="works-detail__list">
+              <li>① 現地での不具合一次情報（故障状況・原因・処置内容）</li>
+              <li>② 製品の使用目的（顧客のニーズに合った改善を可能に）</li>
+              <li>③ 故障時の状況（作業中／休止中など）</li>
+              <li>④ 顧客の業種（業界別の適合性評価）</li>
+              <li>⑤ 実際の作業状況・風景（動画／写真でリスク要因推定）</li>
+              <li>⑥ 使用しているオプション／アクセサリー</li>
+              <li>⑦ 製品の使用時間（耐久性評価）</li>
+              <li>⑧ 修理後の使用状況</li>
+              <li>⑨ 製品の取り扱い方法</li>
+            </ul>
+          </article>
+
+          <article class="works-detail__block">
+            <div class="works-detail__block-num">04</div>
+            <h2 class="works-detail__block-title">使用技術</h2>
+            <div class="works-detail__tech">
+              <span class="works-detail__tech-tag">Power BI</span>
+              <span class="works-detail__tech-tag">Dataverse</span>
+              <span class="works-detail__tech-tag">Power Apps</span>
+              <span class="works-detail__tech-tag">DAX / Power Query</span>
+              <span class="works-detail__tech-tag">Excel / SQL データソース</span>
+              <span class="works-detail__tech-tag">アラート通知設計</span>
+            </div>
+          </article>
+
+          <article class="works-detail__block">
+            <div class="works-detail__block-num">05</div>
+            <h2 class="works-detail__block-title">導入効果</h2>
+            <ul class="works-detail__list">
+              <li>短時間故障や急激な不具合増加の<strong>兆候を早期捕捉</strong></li>
+              <li>クレーム費用低減と重点調査対象の優先順位付け</li>
+              <li>製造起因／使用起因の<strong>切り分けスピードが向上</strong></li>
+              <li>経営・品質会議での共通言語となるダッシュボード</li>
+            </ul>
+          </article>
+
+          <article class="works-detail__block">
+            <div class="works-detail__block-num">06</div>
+            <h2 class="works-detail__block-title">対象部門</h2>
+            <ul class="works-detail__list">
+              <li>経営層</li>
+              <li>品質保証部門</li>
+              <li>製造部門</li>
+              <li>サービス・保守部門</li>
+              <li>DX推進部門</li>
+            </ul>
+          </article>
+
+          <article class="works-detail__block">
+            <div class="works-detail__block-num">07</div>
+            <h2 class="works-detail__block-title">BIGRING社が支援できること</h2>
+            <ul class="works-detail__list">
+              <li>不具合データの集約・前処理（Excel / SQL / Dataverse）</li>
+              <li>5軸ダッシュボードの企画・設計・実装</li>
+              <li>近似曲線・変化点検出アラートの組み込み</li>
+              <li>クレーム情報収集の運用設計（9項目テンプレ）</li>
+              <li>経営／現場で使い分ける階層型ダッシュボード設計</li>
+            </ul>
+          </article>
+
+          <article class="works-detail__block works-detail__note">
+            <div class="works-detail__block-num">NOTE</div>
+            <h2 class="works-detail__block-title">注意書き</h2>
+            <p class="works-detail__block-text">
+              守秘義務のため、社名・製品名・数値・画像などの詳細情報は一部匿名化しています。
+            </p>
+          </article>
+
+        </div>
+
+        <div class="works-detail__footer">
+          <a href="mailto:power.of.dreams@bigring.jp?subject=%E3%80%90Power%20BI%E5%93%81%E8%B3%AA%E3%83%80%E3%83%83%E3%82%B7%E3%83%A5%E3%83%9C%E3%83%BC%E3%83%89%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E3%81%AE%E7%9B%B8%E8%AB%87%E3%80%91&body=%E4%BC%9A%E7%A4%BE%E5%90%8D%EF%BC%9A%0A%E3%81%8A%E5%90%8D%E5%89%8D%EF%BC%9A%0A%E9%83%A8%E7%BD%B2%E5%90%8D%EF%BC%9A%0A%E3%81%94%E7%9B%B8%E8%AB%87%E5%86%85%E5%AE%B9%EF%BC%9A%0A" class="works-detail__home-btn works-detail__home-btn--mail">この実績について無料相談する</a>
+          <a href="index.html" class="works-detail__home-btn works-detail__home-btn--outline">トップページへ戻る</a>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <span class="footer__name">BIGRING</span>
+        <span class="footer__role">AI × Manufacturing DX</span>
+      </div>
+      <nav class="footer__nav" aria-label="フッターナビゲーション">
+        <a href="index.html#fv"             class="footer__link">HOME</a>
+        <a href="index.html#service-lines"  class="footer__link">SERVICES</a>
+        <a href="index.html#kpi"            class="footer__link">RESULTS</a>
+        <a href="index.html#cases"          class="footer__link">CASES</a>
+        <a href="index.html#faq"            class="footer__link">FAQ</a>
+        <a href="index.html#final-cta"      class="footer__link">CONTACT</a>
+      </nav>
+      <p class="footer__copy">&copy; 2026 BIGRING. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

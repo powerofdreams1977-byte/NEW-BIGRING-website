@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>アルミ鋳造工程の割れ要因解明 実績詳細 | BIGRING株式会社</title>
+  <meta name="description" content="工程内不具合・センサーデータ・材料成分・研究論文を統合してAI解析し、アルミ鋳造の割れ要因（冷却水温・トラフ温度・鋳型降下速度）を特定した実績の詳細レポート。" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="header is-scrolled" id="header">
+    <div class="header__inner">
+      <a href="index.html" class="header__logo">BIGRING</a>
+      <button class="header__hamburger" id="hamburger" aria-label="メニューを開く" aria-expanded="false">
+        <span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span>
+      </button>
+      <nav class="header__nav" id="nav">
+        <ul class="header__nav-list">
+          <li><a href="index.html#fv"             class="header__nav-link">HOME</a></li>
+          <li><a href="index.html#service-lines"  class="header__nav-link">SERVICES</a></li>
+          <li><a href="index.html#kpi"            class="header__nav-link">RESULTS</a></li>
+          <li><a href="index.html#cases"          class="header__nav-link">CASES</a></li>
+          <li><a href="index.html#faq"            class="header__nav-link">FAQ</a></li>
+          <li><a href="index.html#final-cta"      class="header__nav-link">CONTACT</a></li>
+        </ul>
+        <div class="header__actions">
+          <a href="mailto:power.of.dreams@bigring.jp?subject=%E3%80%90BIGRING%E3%81%B8%E3%81%AE%E7%84%A1%E6%96%99%E7%9B%B8%E8%AB%87%E3%80%91&body=%E4%BC%9A%E7%A4%BE%E5%90%8D%EF%BC%9A%0A%E3%81%8A%E5%90%8D%E5%89%8D%EF%BC%9A%0A%E9%83%A8%E7%BD%B2%E5%90%8D%EF%BC%9A%0A%E3%81%94%E7%9B%B8%E8%AB%87%E5%86%85%E5%AE%B9%EF%BC%9A%0A" class="header__btn header__btn--primary" id="btn-free-consult">無料相談</a>
+          <a href="#" class="header__btn header__btn--outline" id="btn-doc-request" data-doc-request>資料請求</a>
+        </div>
+      </nav>
+    </div>
+    <div class="header__notice" id="doc-request-notice" role="status" aria-live="polite" hidden>
+      <div class="header__notice-inner">資料請求フォームは現在準備中です。</div>
+    </div>
+  </header>
+
+  <main>
+    <section class="works-detail section">
+      <div class="container">
+
+        <a href="index.html" class="works-detail__back">← トップページへ戻る</a>
+
+        <div class="works-detail__header">
+          <span class="works-detail__label">WORKS DETAIL — CASE 02</span>
+          <h1 class="works-detail__title">アルミ鋳造工程の割れ不具合<br />要因解明</h1>
+          <div class="works-detail__divider"></div>
+          <p class="works-detail__caption">
+            工程データ × センサー × 成分 × 研究論文を統合解析し、割れ発生メカニズムを特定
+          </p>
+        </div>
+
+        <!-- 結論ハイライト -->
+        <div class="works-detail__finding">
+          <span class="works-detail__finding-label">KEY FINDING</span>
+          <p class="works-detail__finding-text">
+            <strong>冷却水温度 27.5℃以下</strong> ×
+            <strong>鋳型降下速度 50mm/分以下</strong> の領域で
+            アルミ割れ品の頻度が高いことを特定。
+          </p>
+          <p class="works-detail__finding-sub">
+            一方で「降下速度 50mm/分以上 × 冷却水温度 27.5℃以上」の領域では不良がほとんど発生していなかった。
+          </p>
+        </div>
+
+        <div class="works-detail__body">
+
+          <article class="works-detail__block">
+            <div class="works-detail__block-num">01</div>
+            <h2 class="works-detail__block-title">課題</h2>
+            <p class="works-detail__block-text">
+              アルミ鋳造工程の「割れ」不具合が断続的に発生しており、発生条件が明確でなかった。工程データ・センサー値・材料成分など複数のデータソースは存在するものの、どの条件が割れに効いているかをベテラン経験のみに頼っており、定量的な根拠が不足していた。
+            </p>
+          </article>
+
+          <article class="works-detail__block">
+            <div class="works-detail__block-num">02</div>
+            <h2 class="works-detail__block-title">解決アプローチ</h2>
+            <p class="works-detail__block-text">
+              4種類のデータソースを段階的に統合解析し、AI・機械学習・研究論文分析の組み合わせで割れメカニズムを特定するアプローチを取りました。
+            </p>
+            <ul class="works-detail__list">
+              <li><strong>① 工程内不具合情報：</strong>アルミ鋳造工程での不具合情報を分析</li>
+              <li><strong>② 設備センサー情報：</strong>センサーデータを収集＆解析</li>
+              <li><strong>③ 材料成分データ：</strong>金属材料成分情報をデータ解析</li>
+              <li><strong>④ ビッグデータ統合解析：</strong>上記①〜③の傾向性を分析（事例1）</li>
+              <li><strong>⑤ 研究論文の収集：</strong>AIによるアルミ鋳造不具合メカニズムの論文収集＆分析</li>
+              <li><strong>⑥ AI機械学習：</strong>不具合メカニズムの解析（事例2）</li>
+            </ul>
+          </article>
+
+          <article class="works-detail__block">
+            <div class="works-detail__block-num">03</div>
+            <h2 class="works-detail__block-title">解析で見えた割れ要因</h2>
+            <div class="works-detail__factor">
+              <div class="works-detail__factor-item">
+                <h3 class="works-detail__factor-name">1. アルミ幅サイズの違い</h3>
+                <p class="works-detail__factor-text">200以上／200未満で割れあり・なしの正規分布に大きな違いはなく、<strong>幅サイズの影響は限定的</strong>と判断。他要因の影響を疑う方向に。</p>
+              </div>
+              <div class="works-detail__factor-item works-detail__factor-item--key">
+                <h3 class="works-detail__factor-name">2. 冷却水温度（KEY）</h3>
+                <p class="works-detail__factor-text">割れありデータは<strong>低い冷却水温に集中</strong>。急激な冷却で内部応力が増加し、割れが発生しやすくなる可能性。</p>
+              </div>
+              <div class="works-detail__factor-item works-detail__factor-item--key">
+                <h3 class="works-detail__factor-name">3. トラフ温度（KEY）</h3>
+                <p class="works-detail__factor-text">割れありデータは<strong>高いトラフ温度に集中</strong>。冷却が不均一になり内部応力が増加して割れに至る可能性。</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="works-detail__block">
+            <div class="works-detail__block-num">04</div>
+            <h2 class="works-detail__block-title">提示した対策案</h2>
+            <p class="works-detail__block-text">
+              割れは <strong>「冷却水温度が低く × トラフ温度が高い」</strong> 場合に上記メカニズムで発生する、と結論。以下の管理が有効と提示：
+            </p>
+            <ul class="works-detail__list">
+              <li>冷却水温を適切に管理し、<strong>やや高めの温度に保つ</strong></li>
+              <li>トラフ温度を適切に管理し、<strong>適度な温度に保つ</strong></li>
+              <li>鋳型降下速度と冷却水温度の組合せで管理閾値を運用</li>
+            </ul>
+          </article>
+
+          <article class="works-detail__block">
+            <div class="works-detail__block-num">05</div>
+            <h2 class="works-detail__block-title">使用技術</h2>
+            <div class="works-detail__tech">
+              <span class="works-detail__tech-tag">機械学習</span>
+              <span class="works-detail__tech-tag">統計解析</span>
+              <span class="works-detail__tech-tag">研究論文 AI分析</span>
+              <span class="works-detail__tech-tag">Python (pandas / scikit-learn)</span>
+              <span class="works-detail__tech-tag">SHAP（要因寄与度）</span>
+              <span class="works-detail__tech-tag">Power BI</span>
+            </div>
+          </article>
+
+          <article class="works-detail__block">
+            <div class="works-detail__block-num">06</div>
+            <h2 class="works-detail__block-title">導入効果</h2>
+            <p class="works-detail__block-text">
+              ベテラン経験頼みだった「割れ発生条件」が定量化され、工程条件の見直しと管理ポイントの再設定に貢献。割れ要因と対策が明文化されたことで、品質保証・製造・生産技術の3部門で共通の改善議論ができる状態を実現。
+            </p>
+          </article>
+
+          <article class="works-detail__block">
+            <div class="works-detail__block-num">07</div>
+            <h2 class="works-detail__block-title">対象部門</h2>
+            <ul class="works-detail__list">
+              <li>品質保証部門</li>
+              <li>製造部門</li>
+              <li>生産技術部門</li>
+              <li>開発部門</li>
+            </ul>
+          </article>
+
+          <article class="works-detail__block">
+            <div class="works-detail__block-num">08</div>
+            <h2 class="works-detail__block-title">BIGRING社が支援できること</h2>
+            <ul class="works-detail__list">
+              <li>工程データ・センサー・成分データの統合解析</li>
+              <li>不具合メカニズムの研究論文収集と要約</li>
+              <li>機械学習による要因相関分析・寄与度可視化</li>
+              <li>具体的な管理閾値・対策案の提示と検証</li>
+              <li>Power BI ダッシュボードでの継続モニタリング設計</li>
+            </ul>
+          </article>
+
+          <article class="works-detail__block works-detail__note">
+            <div class="works-detail__block-num">NOTE</div>
+            <h2 class="works-detail__block-title">注意書き</h2>
+            <p class="works-detail__block-text">
+              守秘義務のため、社名・製品名・数値・画像などの詳細情報は一部匿名化しています。
+            </p>
+          </article>
+
+        </div>
+
+        <div class="works-detail__footer">
+          <a href="mailto:power.of.dreams@bigring.jp?subject=%E3%80%90%E3%82%A2%E3%83%AB%E3%83%9F%E9%8B%B3%E9%80%A0%E8%A6%81%E5%9B%A0%E8%A7%A3%E6%98%8E%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E3%81%AE%E7%9B%B8%E8%AB%87%E3%80%91&body=%E4%BC%9A%E7%A4%BE%E5%90%8D%EF%BC%9A%0A%E3%81%8A%E5%90%8D%E5%89%8D%EF%BC%9A%0A%E9%83%A8%E7%BD%B2%E5%90%8D%EF%BC%9A%0A%E3%81%94%E7%9B%B8%E8%AB%87%E5%86%85%E5%AE%B9%EF%BC%9A%0A" class="works-detail__home-btn works-detail__home-btn--mail">この実績について無料相談する</a>
+          <a href="index.html" class="works-detail__home-btn works-detail__home-btn--outline">トップページへ戻る</a>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <span class="footer__name">BIGRING</span>
+        <span class="footer__role">AI × Manufacturing DX</span>
+      </div>
+      <nav class="footer__nav" aria-label="フッターナビゲーション">
+        <a href="index.html#fv"             class="footer__link">HOME</a>
+        <a href="index.html#service-lines"  class="footer__link">SERVICES</a>
+        <a href="index.html#kpi"            class="footer__link">RESULTS</a>
+        <a href="index.html#cases"          class="footer__link">CASES</a>
+        <a href="index.html#faq"            class="footer__link">FAQ</a>
+        <a href="index.html#final-cta"      class="footer__link">CONTACT</a>
+      </nav>
+      <p class="footer__copy">&copy; 2026 BIGRING. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

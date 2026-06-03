@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>過去トラブル検索AI 実績詳細 | BIGRING株式会社</title>
+  <meta name="description" content="過去不具合画像DBに対するChatGPT・Genspark・Geminiの類似検出精度を実測比較。ChatGPTが正答率100%を達成した検証実績の詳細レポート。" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="header is-scrolled" id="header">
+    <div class="header__inner">
+      <a href="index.html" class="header__logo">BIGRING</a>
+      <button class="header__hamburger" id="hamburger" aria-label="メニューを開く" aria-expanded="false">
+        <span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span>
+      </button>
+      <nav class="header__nav" id="nav">
+        <ul class="header__nav-list">
+          <li><a href="index.html#fv"             class="header__nav-link">HOME</a></li>
+          <li><a href="index.html#service-lines"  class="header__nav-link">SERVICES</a></li>
+          <li><a href="index.html#kpi"            class="header__nav-link">RESULTS</a></li>
+          <li><a href="index.html#cases"          class="header__nav-link">CASES</a></li>
+          <li><a href="index.html#faq"            class="header__nav-link">FAQ</a></li>
+          <li><a href="index.html#final-cta"      class="header__nav-link">CONTACT</a></li>
+        </ul>
+        <div class="header__actions">
+          <a href="mailto:power.of.dreams@bigring.jp?subject=%E3%80%90BIGRING%E3%81%B8%E3%81%AE%E7%84%A1%E6%96%99%E7%9B%B8%E8%AB%87%E3%80%91&body=%E4%BC%9A%E7%A4%BE%E5%90%8D%EF%BC%9A%0A%E3%81%8A%E5%90%8D%E5%89%8D%EF%BC%9A%0A%E9%83%A8%E7%BD%B2%E5%90%8D%EF%BC%9A%0A%E3%81%94%E7%9B%B8%E8%AB%87%E5%86%85%E5%AE%B9%EF%BC%9A%0A" class="header__btn header__btn--primary" id="btn-free-consult">無料相談</a>
+          <a href="#" class="header__btn header__btn--outline" id="btn-doc-request" data-doc-request>資料請求</a>
+        </div>
+      </nav>
+    </div>
+    <div class="header__notice" id="doc-request-notice" role="status" aria-live="polite" hidden>
+      <div class="header__notice-inner">資料請求フォームは現在準備中です。</div>
+    </div>
+  </header>
+
+  <main>
+    <section class="works-detail section">
+      <div class="container">
+
+        <a href="index.html" class="works-detail__back">← トップページへ戻る</a>
+
+        <div class="works-detail__header">
+          <span class="works-detail__label">WORKS DETAIL — CASE 01</span>
+          <h1 class="works-detail__title">過去トラブル検索AI<br />（不具合画像の類似事例検出）</h1>
+          <div class="works-detail__divider"></div>
+          <p class="works-detail__caption">
+            ChatGPT / Genspark / Gemini を実データで比較し、ChatGPTが正答率100%を達成した検証実績<br />
+            <span class="works-detail__caption-date">検証日：2025年12月17日</span>
+          </p>
+        </div>
+
+        <!-- ハイライト：検証結果のスコアカード -->
+        <div class="works-detail__hero">
+          <div class="works-detail__score works-detail__score--win">
+            <span class="works-detail__score-rank">WINNER</span>
+            <span class="works-detail__score-name">ChatGPT</span>
+            <span class="works-detail__score-model">GPT-4 series</span>
+            <span class="works-detail__score-value">100<span class="works-detail__score-unit">%</span></span>
+            <span class="works-detail__score-detail">正解 2 / 2 問</span>
+          </div>
+          <div class="works-detail__score">
+            <span class="works-detail__score-rank">Not Matched</span>
+            <span class="works-detail__score-name">Genspark</span>
+            <span class="works-detail__score-model">Genspark AI Search</span>
+            <span class="works-detail__score-value works-detail__score-value--low">0<span class="works-detail__score-unit">%</span></span>
+            <span class="works-detail__score-detail">正解 0 / 2 問</span>
+          </div>
+          <div class="works-detail__score">
+            <span class="works-detail__score-rank">Not Successful</span>
+            <span class="works-detail__score-name">Gemini</span>
+            <span class="works-detail__score-model">Gemini 1.5 Pro</span>
+            <span class="works-detail__score-value works-detail__score-value--low">0<span class="works-detail__score-unit">%</span></span>
+            <span class="works-detail__score-detail">正解 0 / 2 問</span>
+          </div>
+        </div>
+
+        <div class="works-detail__body">
+
+          <article class="works-detail__block">
+            <div class="works-detail__block-num">01</div>
+            <h2 class="works-detail__block-title">課題</h2>
+            <p class="works-detail__block-text">
+              過去の不具合情報・クレーム情報・対策報告書がExcel・PDF・紙資料などに散在し、必要な情報をすぐに探せない状態だった。エクセルで管理された膨大な不具合データと画像資産を有効活用したい、というニーズが背景にある。
+            </p>
+          </article>
+
+          <article class="works-detail__block">
+            <div class="works-detail__block-num">02</div>
+            <h2 class="works-detail__block-title">解決策と検証アプローチ</h2>
+            <p class="works-detail__block-text">
+              過去トラブル情報をデータベース化し、自然文検索やキーワード検索で類似事例を抽出できる仕組みを構築。さらに、現場運用に向けて<strong>「画像から正解IDを特定できるか」</strong>を、主要3 AIサービスで定量検証しました。
+            </p>
+            <ul class="works-detail__list">
+              <li>データソース：不具合マスター（Excel）＋ ID付き不具合画像DB</li>
+              <li>入力データ：検証用に切り取った2枚の不具合画像（画像A／画像B）</li>
+              <li>指示プロンプト：「入力画像に最も近い過去の不具合事例＆画像を特定する」</li>
+              <li>判定基準：AIの回答に正解IDが含まれるか（テキスト説明の有無は問わず、ID到達を最優先評価）</li>
+            </ul>
+          </article>
+
+          <article class="works-detail__block">
+            <div class="works-detail__block-num">03</div>
+            <h2 class="works-detail__block-title">検証結果のコメント</h2>
+            <div class="works-detail__compare">
+              <div class="works-detail__compare-col works-detail__compare-col--win">
+                <h3 class="works-detail__compare-title">ChatGPT（GPT-4 series）— 100%</h3>
+                <p class="works-detail__compare-text">
+                  入力された不具合画像の特徴を正しく捉え、過去DBから適切な類似事例IDを提示。異なる不具合パターンの画像に対しても、正確に過去事例とマッチングし、正解IDを導き出した。根拠と説明の一貫性も非常に高いレベル。
+                </p>
+              </div>
+              <div class="works-detail__compare-col">
+                <h3 class="works-detail__compare-title">Genspark（AI Search）— 0%</h3>
+                <p class="works-detail__compare-text">
+                  画像自体の解析は行われたが、期待される過去不具合IDには到達せず、関連性の低い情報が提示された。プロンプト再調整の工夫を行ったが改善は限定的で、特定の社内IDと画像の紐付けには成功せず。
+                </p>
+              </div>
+              <div class="works-detail__compare-col">
+                <h3 class="works-detail__compare-title">Gemini（1.5 Pro）— 0%</h3>
+                <p class="works-detail__compare-text">
+                  画像内容の認識はされている可能性があるが、期待される特定IDへの紐づけには至らず。類似画像の説明は行われるものの、業務に直結する「特定IDの検索・照合」タスクでは精度不足という結果。
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <article class="works-detail__block">
+            <div class="works-detail__block-num">04</div>
+            <h2 class="works-detail__block-title">使用技術</h2>
+            <div class="works-detail__tech">
+              <span class="works-detail__tech-tag">ChatGPT (GPT-4)</span>
+              <span class="works-detail__tech-tag">Power Apps</span>
+              <span class="works-detail__tech-tag">Dataverse</span>
+              <span class="works-detail__tech-tag">AI Builder</span>
+              <span class="works-detail__tech-tag">Power BI</span>
+              <span class="works-detail__tech-tag">生成AI</span>
+            </div>
+          </article>
+
+          <article class="works-detail__block">
+            <div class="works-detail__block-num">05</div>
+            <h2 class="works-detail__block-title">導入効果</h2>
+            <p class="works-detail__block-text">
+              類似不具合の確認、原因候補の整理、過去対策の確認を短時間で行えるようにし、<strong>初動対応のスピード向上</strong>に貢献。品質保証・製造・開発・保全部門の情報共有にも活用可能。本検証で「現場実用化に向けたポテンシャルが最も高いモデル＝ChatGPT」と特定し、選定根拠を明文化できた。
+            </p>
+          </article>
+
+          <article class="works-detail__block">
+            <div class="works-detail__block-num">06</div>
+            <h2 class="works-detail__block-title">対象部門</h2>
+            <ul class="works-detail__list">
+              <li>品質保証部門</li>
+              <li>製造部門</li>
+              <li>開発部門</li>
+              <li>保全・設備部門</li>
+              <li>DX推進部門</li>
+            </ul>
+          </article>
+
+          <article class="works-detail__block">
+            <div class="works-detail__block-num">07</div>
+            <h2 class="works-detail__block-title">BIGRING社が支援できること</h2>
+            <ul class="works-detail__list">
+              <li>過去トラブル情報の整理（Excel・PDF・画像データの構造化）</li>
+              <li>Power Appsによる検索アプリ作成</li>
+              <li>Dataverseによるデータベース設計</li>
+              <li>AI Builder・生成AIを使った類似事例検索の組み込み</li>
+              <li>Power BIによる可視化</li>
+              <li>複数AIモデルの実データ比較検証と選定根拠の明文化</li>
+            </ul>
+          </article>
+
+          <article class="works-detail__block works-detail__note">
+            <div class="works-detail__block-num">NOTE</div>
+            <h2 class="works-detail__block-title">注意書き</h2>
+            <p class="works-detail__block-text">
+              守秘義務のため、社名・製品名・数値・画像などの詳細情報は一部匿名化しています。検証スコアは弊社が実施した特定条件下での結果であり、AIサービスの全機能を網羅評価したものではありません。
+            </p>
+          </article>
+
+        </div>
+
+        <div class="works-detail__footer">
+          <a href="mailto:power.of.dreams@bigring.jp?subject=%E3%80%90%E9%81%8E%E5%8E%BB%E3%83%88%E3%83%A9%E3%83%96%E3%83%AB%E6%A4%9C%E7%B4%A2AI%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E3%81%AE%E7%9B%B8%E8%AB%87%E3%80%91&body=%E4%BC%9A%E7%A4%BE%E5%90%8D%EF%BC%9A%0A%E3%81%8A%E5%90%8D%E5%89%8D%EF%BC%9A%0A%E9%83%A8%E7%BD%B2%E5%90%8D%EF%BC%9A%0A%E3%81%94%E7%9B%B8%E8%AB%87%E5%86%85%E5%AE%B9%EF%BC%9A%0A" class="works-detail__home-btn works-detail__home-btn--mail">この実績について無料相談する</a>
+          <a href="index.html" class="works-detail__home-btn works-detail__home-btn--outline">トップページへ戻る</a>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <span class="footer__name">BIGRING</span>
+        <span class="footer__role">AI × Manufacturing DX</span>
+      </div>
+      <nav class="footer__nav" aria-label="フッターナビゲーション">
+        <a href="index.html#fv"             class="footer__link">HOME</a>
+        <a href="index.html#service-lines"  class="footer__link">SERVICES</a>
+        <a href="index.html#kpi"            class="footer__link">RESULTS</a>
+        <a href="index.html#cases"          class="footer__link">CASES</a>
+        <a href="index.html#faq"            class="footer__link">FAQ</a>
+        <a href="index.html#final-cta"      class="footer__link">CONTACT</a>
+      </nav>
+      <p class="footer__copy">&copy; 2026 BIGRING. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
